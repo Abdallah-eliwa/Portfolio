@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hi, That’s Abdallah Eliwa | Media Buyer</title>
+<meta name="theme-color" content="#0b2447">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{--navy:#0b2447;--blue:#2f6fdc;--sky:#9cc9ff;--page:#eef3fa;--card:#fff;--fg:#1b2b45;--head:#0b2447;--muted:#5a6b88;--line:#d6e0f0;--soft:#f4f8ff;--link:#1f5fc4;color-scheme:light}
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -63,7 +68,17 @@ main>section#contact{background:var(--navy);border-color:var(--navy);color:#dbe7
 .ic a{display:block;width:3rem;height:3rem;border-radius:.8rem}
 .ic svg{display:block;width:100%;height:100%}
 footer{margin-top:2.5rem;font-size:.85rem;color:var(--muted);text-align:center}
-@media (max-width:30rem){main>section{padding:1.5rem 1.15rem}}
+.who{display:flex;align-items:center;gap:1.5rem;margin:3.5rem 0 1.5rem}
+.who h1{margin-top:0}
+.who .role{margin:.6rem 0 0}
+.me{width:9rem;height:9rem;flex:none;border-radius:50%;object-fit:cover;background:#14305c;border:3px solid rgba(156,201,255,.6)}
+.ads{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.1rem;margin:1.25rem 0 1.5rem;align-items:start}
+.ads figure{margin:0}
+.ads a{display:block}
+.ads img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.ads figcaption{margin-top:.5rem;font-size:.85rem;line-height:1.5;color:var(--muted)}
+.ads figcaption b{display:block;color:var(--head);font-size:.95rem}
+@media (max-width:30rem){main>section{padding:1.5rem 1.15rem}.who{flex-direction:column;align-items:flex-start;gap:1.1rem;margin-top:2.5rem}.me{width:7rem;height:7rem}}
 </style>
 </head>
 <body>
@@ -72,8 +87,13 @@ footer{margin-top:2.5rem;font-size:.85rem;color:var(--muted);text-align:center}
 <div><a href="#tijan"><span class="e">Case study</span><span class="a">دراسة الحالة</span></a><a href="#contact"><span class="e">Contact</span><span class="a">تواصل</span></a></div>
 <button id="lang" type="button">العربية</button>
 </nav>
+<div class="who">
+<img class="me" src="images/abdallah-eliwa.jpg" width="640" height="640" alt="Abdallah Eliwa" fetchpriority="high">
+<div>
 <h1>Abdallah Eliwa</h1>
 <p class="role"><span class="e">Junior Media Buyer, Meta Ads</span><span class="a">Junior Media Buyer متخصص في إعلانات Meta</span></p>
+</div>
+</div>
 <p class="lead e">This case study is a temporary step. I do not have work experience yet, so I choose brands, study how they advertise, and work as hard as I can to build experience from each one.</p>
 <p class="lead a">دراسة الحالة هذه خطوة مؤقتة. ليست لدي خبرة عمل سابقة، لذلك أختار براندات وأدرس كيف تعلن، وأبذل أقصى جهدي لأكتسب الخبرة من كل واحد منها.</p>
 </div></header>
@@ -153,6 +173,13 @@ footer{margin-top:2.5rem;font-size:.85rem;color:var(--muted);text-align:center}
 <tr><td>Nesaa</td><td class="n">52</td><td><span class="e">Video</span><span class="a">فيديو</span></td><td>“Black Friday. Up to 70% off”</td><td><span class="e">Up to 70% off</span><span class="a">حتى 70%</span></td><td class="n">Nov 19, 2026</td></tr>
 <tr><td>Le Voile</td><td class="n">230</td><td><span class="e">Image</span><span class="a">صورة</span></td><td>“New season, new Shawls”</td><td><span class="e">None shown</span><span class="a">لا يوجد</span></td><td class="n">Nov 3, 2026</td></tr>
 </tbody></table></div>
+<p class="s e">Screenshots from Meta Ad Library, cropped to the ad. Tap one to open it full size.</p>
+<p class="s a">لقطات من Meta Ad Library، مقصوصة على الإعلان فقط. اضغط على أي صورة لفتحها بالحجم الكامل.</p>
+<div class="ads">
+<figure><a href="images/ads/tijan-ad.png" target="_blank" rel="noopener"><img src="images/ads/tijan-ad.png" width="294" height="292" loading="lazy" alt="Screenshot of the Tijan ad"></a><figcaption><b>Tijan</b><span class="e">Image ad, running since Nov 12, 2026</span><span class="a">إعلان صورة، يعمل منذ 12 نوفمبر 2026</span></figcaption></figure>
+<figure><a href="images/ads/nesaa-ad.png" target="_blank" rel="noopener"><img src="images/ads/nesaa-ad.png" width="337" height="505" loading="lazy" alt="Screenshot of the Nesaa ad"></a><figcaption><b>Nesaa</b><span class="e">Video ad, running since Nov 19, 2026</span><span class="a">إعلان فيديو، يعمل منذ 19 نوفمبر 2026</span></figcaption></figure>
+<figure><a href="images/ads/le-voile-ad.png" target="_blank" rel="noopener"><img src="images/ads/le-voile-ad.png" width="337" height="469" loading="lazy" alt="Screenshot of the Le Voile ad"></a><figcaption><b>Le Voile</b><span class="e">Image ad, running since Nov 3, 2026</span><span class="a">إعلان صورة، يعمل منذ 3 نوفمبر 2026</span></figcaption></figure>
+</div>
 <ul class="e">
 <li>Two of the three ads lead with a discount. I looked in Black Friday week, so this may be seasonal.</li>
 <li>All three buttons send people straight to buy, not to a message.</li>
